@@ -102,3 +102,4 @@ This project is licensed under the MIT License.
 
 > [!TIP]
 > **Pro-Tip**: For the best experience, ensure your Python installation includes current SSL certificates (required for real Gmail SMTP).
+# vehicle_vault
